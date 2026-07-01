@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-AiPromptLabApplication<ai-prompt-lab>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "it.simonefesta.aipromptlab.AiPromptLabApplication",
+            "projectName": "ai-prompt-lab",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
